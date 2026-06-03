@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basureros Clandestinos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        nav {
+            background: #1b5e20;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        footer {
+            background: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .impactos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .impacto {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Basureros Clandestinos</h1>
+    <p>Un problema ambiental que afecta a todos</p>
+</header>
+
+<nav>
+    <a href="#que-son">¿Qué son?</a>
+    <a href="#causas">Causas</a>
+    <a href="#impactos">Impactos</a>
+    <a href="#soluciones">Soluciones</a>
+</nav>
+
+<section id="que-son">
+    <div class="card">
+        <h2>¿Qué son los basureros clandestinos?</h2>
+        <p>
+            Los basureros clandestinos son lugares donde se depositan residuos de manera ilegal.
+            Estos espacios generan contaminación ambiental, afectan la salud de las personas
+            y deterioran el paisaje natural y urbano.
+        </p>
+        <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b" alt="Basura en terreno">
+    </div>
+</section>
+
+<section id="causas">
+    <div class="card">
+        <h2>Principales causas</h2>
+        <ul>
+            <li>Falta de educación ambiental.</li>
+            <li>Escasez de puntos limpios y reciclaje.</li>
+            <li>Mala gestión de residuos.</li>
+            <li>Falta de fiscalización.</li>
+            <li>Conductas irresponsables de algunas personas y empresas.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="impactos">
+    <h2>Impactos de los basureros clandestinos</h2>
+
+    <div class="impactos">
+        <div class="impacto">
+            <h3>🌱 Medio Ambiente</h3>
+            <p>Contaminan el suelo, el agua y el aire.</p>
+        </div>
+
+        <div class="impacto">
+            <h3>🐦 Biodiversidad</h3>
+            <p>Perjudican a animales y plantas de la zona.</p>
+        </div>
+
+        <div class="impacto">
+            <h3>🏥 Salud</h3>
+            <p>Favorecen la aparición de plagas y enfermedades.</p>
+        </div>
+
+        <div class="impacto">
+            <h3>🏘️ Comunidad</h3>
+            <p>Generan malos olores y disminuyen la calidad de vida.</p>
+        </div>
+    </div>
+</section>
+
+<section id="soluciones">
+    <div class="card">
+        <h2>¿Qué podemos hacer?</h2>
+        <p>
+            Combatir los basureros clandestinos requiere la colaboración de toda la comunidad.
+            Algunas acciones importantes son:
+        </p>
+
+        <ul>
+            <li>Reciclar correctamente.</li>
+            <li>Utilizar puntos limpios autorizados.</li>
+            <li>Denunciar vertederos ilegales.</li>
+            <li>Participar en actividades de limpieza comunitaria.</li>
+            <li>Promover la educación ambiental.</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    <p>
+        Fuente:
+        Ministerio del Medio Ambiente de Chile -
+        https://mma.gob.cl/
+    </p>
+</footer>
+
+</body>
+</html>
+</body>
+</html>
